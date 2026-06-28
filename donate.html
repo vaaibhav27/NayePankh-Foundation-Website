@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Donate Now | Support NayePankh Foundation (80G Tax Benefit)</title>
+  <meta name="description" content="Support NayePankh Foundation by donating food, sanitary pads, or education funds. Claim 50% tax exemption on donations under Section 80G of Income Tax Act.">
+  <meta name="keywords" content="donate to NGO, NayePankh donation, 80G receipt, feed poor children NGO, sponsor child education India">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="logoLink">
+        <img src="images/logo.png" alt="NayePankh Foundation Logo">
+        <span>NayePankh</span>
+      </a>
+      
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="certificates.html">Our Certificates</a></li>
+        <li><a href="press.html">Newspaper Recognition</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      
+      <div class="right-nav">
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Theme">
+          <i class="fas fa-sun"></i>
+        </button>
+        <a href="donate.html" class="btn btn-primary active" id="headerDonateBtn">Donate Now</a>
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Inner Page Header -->
+  <section class="page-header" id="donatePageHeader">
+    <div class="container">
+      <h1>Make a Contribution</h1>
+      <div class="breadcrumb" id="donateBreadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-separator"><i class="fas fa-chevron-right" style="font-size: 10px;"></i></span>
+        <span>Donate</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Donation Main Content Section -->
+  <section class="section-padding" id="donationContentSection">
+    <div class="container">
+      <div class="donate-layout">
+        
+        <!-- Left: Interactive Donation Card -->
+        <div class="donation-card reveal" id="donationFormCard">
+          <form id="donationForm" onsubmit="return false;">
+            <span class="section-tag">Empower Lives</span>
+            <h2 style="font-size: 24px; margin-bottom: 25px;">Support Our Initiatives</h2>
+            
+            <!-- Type Tabs -->
+            <div class="donation-tabs" id="donationTabs">
+              <div class="donate-tab active" data-type="once" id="tabOnce">One-Time Donation</div>
+              <div class="donate-tab" data-type="monthly" id="tabMonthly">Monthly Contribution</div>
+            </div>
+
+            <!-- Amount Presets -->
+            <div class="donate-amount-presets" id="presetsGrid">
+              <div class="preset-btn" data-amount="300">₹300</div>
+              <div class="preset-btn active" data-amount="500">₹500</div>
+              <div class="preset-btn" data-amount="1500">₹1,500</div>
+              <div class="preset-btn" data-amount="3000">₹3,000</div>
+            </div>
+
+            <!-- Custom Amount Input -->
+            <div class="custom-amount-wrapper">
+              <span class="currency-symbol">₹</span>
+              <input type="number" id="customAmount" class="custom-amount-input" value="500" min="100" placeholder="Other Amount" required aria-label="Donation Amount Input">
+            </div>
+
+            <!-- Dynamic Impact Preview Card -->
+            <div class="impact-preview-box" id="impactPreviewBox">
+              <i class="fas fa-utensils impact-icon" id="impactIcon"></i>
+              <div class="impact-text">
+                <h4 id="impactTitle">Food Kit Relief</h4>
+                <p id="impactDesc">Feeds 5 underprivileged children with full warm meals for a day.</p>
+              </div>
+            </div>
+
+            <h3 style="font-size: 18px; margin-bottom: 20px; border-top: 1px solid var(--glass-border); padding-top: 25px;">Donor Information (For 80G Receipt)</h3>
+
+            <!-- Donor Personal Details Grid -->
+            <div class="donation-details-form" id="donorDetailsGrid">
+              <div class="form-group">
+                <label for="donorName">Full Name *</label>
+                <input type="text" id="donorName" placeholder="Your Full Name" required>
+              </div>
+              <div class="form-group">
+                <label for="donorEmail">Email Address *</label>
+                <input type="email" id="donorEmail" placeholder="name@example.com" required>
+              </div>
+              <div class="form-group">
+                <label for="donorPhone">Phone Number *</label>
+                <input type="tel" id="donorPhone" placeholder="10 Digit Phone Number" required pattern="[0-9]{10}">
+              </div>
+              <div class="form-group">
+                <label for="donorPAN">PAN Card Number (Optional)</label>
+                <input type="text" id="donorPAN" placeholder="ABCDE1234F" style="text-transform: uppercase;">
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="donateSubmitBtn" style="width: 100%; padding: 18px 0; font-size: 17px;">Proceed to Secure Checkout</button>
+          </form>
+        </div>
+
+        <!-- Right Side: Tax Benefit & Direct Bank Details -->
+        <div class="reveal" style="display: flex; flex-direction: column; gap: 30px;" id="sidePanel">
+          <!-- 80G Exemption Info Card -->
+          <div class="tax-benefit-card" id="taxExemptionCard">
+            <h3><i class="fas fa-shield-halved"></i> 80G Tax Exemption Benefit</h3>
+            <p>NayePankh Foundation is registered under Section 80G of the Income Tax Act, 1961 (URN: <strong>AAGAN9381EF20227</strong>). Indian residents can claim a 50% tax deduction on all donations made. An official 80G tax receipt will be sent automatically to your registered email.</p>
+          </div>
+
+          <!-- Bank Account Details Card -->
+          <div class="bank-info-box" id="bankDetailsCard">
+            <h3><i class="fas fa-university" style="color: var(--primary);"></i> Direct Bank Transfer</h3>
+            <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 25px; line-height: 1.6;">You can also transfer funds directly via NetBanking / IMPS / NEFT into our official bank account:</p>
+            
+            <div class="bank-details-list">
+              <div class="bank-detail-item">
+                <span>Account Name</span>
+                <span>NAYEPANKH FOUNDATION</span>
+              </div>
+              <div class="bank-detail-item">
+                <span>Bank Name</span>
+                <span>ICICI Bank Ltd</span>
+              </div>
+              <div class="bank-detail-item">
+                <span>Account Number</span>
+                <span>350808383185</span>
+              </div>
+              <div class="bank-detail-item">
+                <span>IFSC Code</span>
+                <span>ICIC0001042</span>
+              </div>
+              <div class="bank-detail-item">
+                <span>Branch Name</span>
+                <span>P. Road, Kanpur</span>
+              </div>
+              <div class="bank-detail-item">
+                <span>Account Type</span>
+                <span>Current Account</span>
+              </div>
+            </div>
+            <p style="font-size: 12px; color: var(--text-muted); margin-top: 20px; font-style: italic; line-height: 1.5;">* Note: After performing a direct bank transfer, please email a screenshot of the transaction ID along with your PAN details to <a href="mailto:info@nayepankh.com" style="color: var(--primary); font-weight: 600;">info@nayepankh.com</a> to receive your 80G receipt.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Mock Checkout Modal -->
+  <div class="modal" id="donationModal">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close-btn" aria-label="Close Checkout Modal"><i class="fas fa-times"></i></button>
+      <div class="modal-header">
+        <h2>Secure Payment</h2>
+        <p>Complete your donation safely</p>
+      </div>
+      <div style="text-align: center; margin-bottom: 30px;">
+        <span style="font-size: 14px; color: var(--text-muted); text-transform: uppercase; font-weight: 600; letter-spacing: 1px;">Amount to Pay</span>
+        <div id="modalAmountText" style="font-size: 42px; font-weight: 800; color: var(--primary); margin: 5px 0;">₹500</div>
+        <span style="font-size: 12px; background: rgba(32,191,107,0.1); color: var(--accent); padding: 4px 12px; border-radius: 50px; font-weight: 700;"><i class="fas fa-lock"></i> SSL Secured 256-bit Connection</span>
+      </div>
+
+      <!-- Payment Method Presets -->
+      <div style="display: flex; flex-direction: column; gap: 15px; margin-bottom: 30px;">
+        <label style="font-size: 13px; font-weight: 700; color: var(--text-muted); text-transform: uppercase;">Select Payment Method</label>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
+          <button style="border: 2px solid var(--primary); background: rgba(var(--primary-rgb), 0.05); color: var(--text-color); padding: 15px 0; border-radius: var(--radius-sm); font-weight: 700; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 5px; font-family: inherit;">
+            <i class="fas fa-mobile-alt" style="font-size: 18px; color: var(--primary);"></i> UPI / QR
+          </button>
+          <button style="border: 1px solid var(--glass-border); background: transparent; color: var(--text-color); padding: 15px 0; border-radius: var(--radius-sm); font-weight: 600; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 5px; font-family: inherit; opacity: 0.6;" disabled>
+            <i class="far fa-credit-card" style="font-size: 18px;"></i> Cards
+          </button>
+          <button style="border: 1px solid var(--glass-border); background: transparent; color: var(--text-color); padding: 15px 0; border-radius: var(--radius-sm); font-weight: 600; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 5px; font-family: inherit; opacity: 0.6;" disabled>
+            <i class="fas fa-university" style="font-size: 18px;"></i> NetBanking
+          </button>
+        </div>
+      </div>
+      <button class="btn btn-primary" id="confirmPaymentBtn" style="width: 100%; padding: 16px 0; font-size: 16px;">Pay & Donate Now</button>
+    </div>
+  </div>
+
+  <!-- Interactive Thank You Modal -->
+  <div class="modal" id="thankYouModal">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content" style="text-align: center;">
+      <button class="modal-close-btn" aria-label="Close Success Modal"><i class="fas fa-times"></i></button>
+      <div style="width: 80px; height: 80px; background: rgba(32,191,107,0.1); color: var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 38px; margin: 0 auto 25px auto;">
+        <i class="fas fa-check-circle"></i>
+      </div>
+      <h2>Thank You!</h2>
+      <p style="color: var(--text-muted); font-size: 15px; margin-bottom: 30px; line-height: 1.6;">
+        Your generous contribution has been received successfully. You are officially part of our mission to uplift lives. <br><br>
+        Your <strong>80G Tax Exemption receipt</strong> will be generated and emailed to your registered address within 24 hours.
+      </p>
+      <a href="index.html" class="btn btn-primary" style="width: 100%;">Return to Home</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-info-col" id="footerInfoCol">
+        <img src="images/logo.png" alt="NayePankh Logo Small">
+        <p>NayePankh Foundation is a UP Government registered NGO (Registration Number: KAP/04397/2021-2022) committed to food relief, basic education, and sanitation distribution for the underprivileged.</p>
+        <div class="social-links">
+          <a href="http://www.instagram.com/nayepankhfoundation" class="social-icon" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/company/nayepankh" class="social-icon" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.youtube.com/@nayepankhfoundation" class="social-icon" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="http://www.facebook.com/nayepankhfoundation" class="social-icon" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="http://www.twitter.com/nayepankh" class="social-icon" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col" id="footerLinksCol">
+        <h4>Useful Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="certificates.html">Our Certificates</a></li>
+          <li><a href="press.html">Newspaper Recognition</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col" id="footerContactCol">
+        <h4>Get in Touch</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+918318508083"><i class="fas fa-phone" style="color: var(--primary); margin-right: 8px;"></i> +91 83185 08083</a></li>
+          <li><a href="mailto:info@nayepankh.com"><i class="fas fa-envelope" style="color: var(--primary); margin-right: 8px;"></i> info@nayepankh.com</a></li>
+          <li><span style="font-size: 14px; color: #a0a5b5;"><i class="fas fa-map-marker-alt" style="color: var(--primary); margin-right: 8px;"></i> Office: 104A/279 P. Road, Kanpur, Uttar Pradesh, India - 208012</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-newsletter" id="footerNewsletterCol">
+        <h4>Stay Updated</h4>
+        <p>Subscribe to our newsletter to receive monthly campaign progress, impact stories, and donation details.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Your Email Address" required class="newsletter-input" aria-label="Email Input">
+          <button type="submit" class="newsletter-btn" aria-label="Subscribe Button"><i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div id="footerCopy">
+        &copy; 2026 NayePankh Foundation. All Rights Reserved. Society Registration Number: KAP/04397/2021-2022.
+      </div>
+      <div class="footer-bottom-links" id="footerBottomLinks">
+        <a href="certificates.html">Tax Exemptions</a>
+        <a href="contact.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

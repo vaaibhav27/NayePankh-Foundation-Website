@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Contact Us | Get in Touch with NayePankh Foundation</title>
+  <meta name="description" content="Contact NayePankh Foundation. Reach out to our Kanpur headquarters for volunteering opportunities, corporate sponsorships, CSR initiatives, or general inquiries.">
+  <meta name="keywords" content="contact NayePankh, NGO office Kanpur, volunteer registration, CSR partnership, NayePankh address">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="logoLink">
+        <img src="images/logo.png" alt="NayePankh Foundation Logo">
+        <span>NayePankh</span>
+      </a>
+      
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="certificates.html">Our Certificates</a></li>
+        <li><a href="press.html">Newspaper Recognition</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+      </ul>
+      
+      <div class="right-nav">
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Theme">
+          <i class="fas fa-sun"></i>
+        </button>
+        <a href="donate.html" class="btn btn-primary" id="headerDonateBtn">Donate Now</a>
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Inner Page Header -->
+  <section class="page-header" id="contactPageHeader">
+    <div class="container">
+      <h1>Get in Touch</h1>
+      <div class="breadcrumb" id="contactBreadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-separator"><i class="fas fa-chevron-right" style="font-size: 10px;"></i></span>
+        <span>Contact Us</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section Main Content -->
+  <section class="section-padding" id="contactContentSection">
+    <div class="container">
+      <div class="contact-layout">
+        
+        <!-- Left Column: Contact info panel & Maps -->
+        <div class="contact-info-panel reveal" id="infoPanel">
+          <span class="section-tag">Direct Lines</span>
+          <h2 style="font-size: 24px; margin-bottom: 10px;">Contact Information</h2>
+          <p style="color: var(--text-muted); font-size: 15px; margin-bottom: 30px;">Reach out directly via phone or email for urgent relief calls, donations pick-ups, or press inquiries.</p>
+          
+          <!-- Card 1: Phone -->
+          <div class="contact-info-card" id="contactPhoneCard">
+            <div class="contact-icon-wrapper"><i class="fas fa-phone-alt"></i></div>
+            <div class="contact-details-box">
+              <h3>Phone Number</h3>
+              <p><a href="tel:+918318508083">+91 83185 08083</a></p>
+              <p><a href="tel:+919118508083">+91 91185 08083</a> (CSR/Corporate)</p>
+            </div>
+          </div>
+
+          <!-- Card 2: Email -->
+          <div class="contact-info-card" id="contactEmailCard">
+            <div class="contact-icon-wrapper"><i class="fas fa-envelope"></i></div>
+            <div class="contact-details-box">
+              <h3>Email Address</h3>
+              <p><a href="mailto:info@nayepankh.com">info@nayepankh.com</a></p>
+              <p><a href="mailto:support@nayepankh.com">support@nayepankh.com</a></p>
+            </div>
+          </div>
+
+          <!-- Card 3: Address -->
+          <div class="contact-info-card" id="contactAddressCard">
+            <div class="contact-icon-wrapper"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-details-box">
+              <h3>Headquarters Address</h3>
+              <p style="line-height: 1.5;">104A/279 P. Road, Kanpur, <br>Uttar Pradesh, India - 208012</p>
+            </div>
+          </div>
+
+          <!-- Interactive Google Maps Frame -->
+          <div class="contact-map-wrapper reveal" id="mapWrapper">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3571.986877402685!2d80.32289417621422!3d26.472251378854497!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399c4784a0d93701%3A0xe54e6015b6d573be!2sP%20Road%20Kanpur!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="NayePankh Kanpur Location Map">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Right Column: Form Panel -->
+        <div class="contact-form-panel reveal" id="formPanel">
+          <span class="section-tag">Send Message</span>
+          <h2>Write to Us</h2>
+          <p>Have questions about volunteering or sponsorships? Leave a message below, and our youth coordinators will follow up shortly.</p>
+          
+          <form class="contact-form" id="contactForm" onsubmit="return false;">
+            <div class="form-group">
+              <label for="contactName">Your Name *</label>
+              <input type="text" id="contactName" placeholder="Enter Full Name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="contactEmail">Your Email *</label>
+              <input type="email" id="contactEmail" placeholder="Enter Email Address" required>
+            </div>
+            
+            <div class="form-group form-group-full">
+              <label for="contactSubject">Subject / Nature of Inquiry *</label>
+              <select id="contactSubject" required>
+                <option value="" disabled selected>Select Inquiry Subject</option>
+                <option value="Volunteer">Join as Ground Volunteer</option>
+                <option value="Sponsorship">Corporate Sponsorship / CSR Partnership</option>
+                <option value="FoodDrive">Host a Food Relief Drive in My City</option>
+                <option value="Media">Press & Media Queries</option>
+                <option value="Other">General Inquiries / Feedback</option>
+              </select>
+            </div>
+            
+            <div class="form-group form-group-full">
+              <label for="contactMessage">Your Message *</label>
+              <textarea id="contactMessage" rows="6" placeholder="Write your details, ideas, or message here..." required></textarea>
+            </div>
+            
+            <div class="form-group-full">
+              <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px 0;">Send Message</button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-info-col" id="footerInfoCol">
+        <img src="images/logo.png" alt="NayePankh Logo Small">
+        <p>NayePankh Foundation is a UP Government registered NGO (Registration Number: KAP/04397/2021-2022) committed to food relief, basic education, and sanitation distribution for the underprivileged.</p>
+        <div class="social-links">
+          <a href="http://www.instagram.com/nayepankhfoundation" class="social-icon" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/company/nayepankh" class="social-icon" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.youtube.com/@nayepankhfoundation" class="social-icon" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="http://www.facebook.com/nayepankhfoundation" class="social-icon" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="http://www.twitter.com/nayepankh" class="social-icon" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col" id="footerLinksCol">
+        <h4>Useful Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="certificates.html">Our Certificates</a></li>
+          <li><a href="press.html">Newspaper Recognition</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col" id="footerContactCol">
+        <h4>Get in Touch</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+918318508083"><i class="fas fa-phone" style="color: var(--primary); margin-right: 8px;"></i> +91 83185 08083</a></li>
+          <li><a href="mailto:info@nayepankh.com"><i class="fas fa-envelope" style="color: var(--primary); margin-right: 8px;"></i> info@nayepankh.com</a></li>
+          <li><span style="font-size: 14px; color: #a0a5b5;"><i class="fas fa-map-marker-alt" style="color: var(--primary); margin-right: 8px;"></i> Office: 104A/279 P. Road, Kanpur, Uttar Pradesh, India - 208012</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-newsletter" id="footerNewsletterCol">
+        <h4>Stay Updated</h4>
+        <p>Subscribe to our newsletter to receive monthly campaign progress, impact stories, and donation details.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Your Email Address" required class="newsletter-input" aria-label="Email Input">
+          <button type="submit" class="newsletter-btn" aria-label="Subscribe Button"><i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div id="footerCopy">
+        &copy; 2026 NayePankh Foundation. All Rights Reserved. Society Registration Number: KAP/04397/2021-2022.
+      </div>
+      <div class="footer-bottom-links" id="footerBottomLinks">
+        <a href="certificates.html">Tax Exemptions</a>
+        <a href="contact.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
